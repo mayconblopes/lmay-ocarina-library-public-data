@@ -7,6 +7,29 @@
           "pt-BR": "Ler artigo"
         },
         "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/articles/how-to-adapt-melodies-for-the-ocarina/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/como-adaptar-melodias-para-a-ocarina/"
+        }
+      },
+      "id": "mensagem-artigo-como-adaptar-melodias-para-a-ocarina",
+      "message": {
+        "en": "Learn how to check your ocarina's range and adapt melodies by changing octaves, keys, or individual notes.",
+        "pt-BR": "Veja como conferir a extensão da sua ocarina e adaptar melodias mudando oitavas, tonalidades ou algumas notas."
+      },
+      "startsAt": "2026-11-28T12:43:53.605Z",
+      "title": {
+        "en": "How to Adapt Melodies for the Ocarina: Octaves, Range, and Transposition",
+        "pt-BR": "Como adaptar melodias para a ocarina: oitavas, extensão e transposição"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
+          "en": "Read article",
+          "pt-BR": "Ler artigo"
+        },
+        "url": {
           "en": "https://ocarinalibrary.barretolopes.com/en/articles/athletic-theme-en/",
           "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/athletic-theme/"
         }
