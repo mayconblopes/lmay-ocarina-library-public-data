@@ -1,19 +1,6 @@
 {
   "products": [
     {
-      "description": {
-        "en": "It is the best-known and most respected Brazilian ceramic ocarina brand. It offers a wide range of models, including single, double, and triple ocarinas, as well as soprano, alto, bass, and other varieties.",
-        "pt-BR": "É a melhor e mais renomada marca brasileira de ocarinas de cerâmica. Tem ocarinas simples, duplas e triplas, sopranos contralto, baixo etc."
-      },
-      "id": "produto-545817670f",
-      "image": "https://ocarinalibrary.barretolopes.com/drive/images/ocarinas/ventokanta/triple-bitumen--b7cd1d4d.jpg",
-      "name": {
-        "en": "VentoKanta Ocarina",
-        "pt-BR": "Ocarina VentoKanta"
-      },
-      "url": "https://www.instagram.com/vento_kanta/"
-    },
-    {
       "brand": "Nomad",
       "buttons": [
         {
@@ -32,12 +19,12 @@
         }
       ],
       "coupon": {
-        "code": "OCARINOV26",
+        "code": "OCARIDEZ26",
         "description": {
           "en": "5% OFF",
           "pt-BR": "5% OFF"
         },
-        "expiresAt": "2026-12-01T03:00:00.000Z"
+        "expiresAt": "2027-01-01T03:00:00.000Z"
       },
       "description": {
         "en": "Compact and durable ocarinas of excellent quality. Innovative design. Inline models. Velvety tone.",
@@ -52,18 +39,51 @@
       "url": "https://meli.la/2MjA9C2"
     },
     {
-      "brand": "Standard",
+      "brand": "Fengya",
       "description": {
-        "en": "Plastic ocarina, basic, durable, with decent sound quality. Excellent for beginners, as it is affordable and offers good tonal quality.",
-        "pt-BR": "Ocarina de plástico, básica, resistente, som decente. Excelente para iniciantes, pois possuem preço acessível e oferecem boa qualidade sonora."
+        "en": "Ceramic ocarinas with excellent craftsmanship. Outstanding tuning and intonation. No acute bend required. Beautiful finish.",
+        "pt-BR": "Ocarinas de cerâmica, muito bem construídas. Excelente afinação. Não necessita de Acute Bend. Belíssimo acabamento."
       },
-      "id": "produto-c5f04cdc77",
-      "image": "https://ocarinalibrary.barretolopes.com/_astro/mini-2dc202e9-cde7-4d48-9e3a-28e24481ac19.zpbtCKFC.webp",
+      "id": "produto-aa3f635713",
+      "image": "https://ocarinalibrary.barretolopes.com/_astro/20261130_133724.DXFLMT0p.jpg",
+      "imageCrop": {
+        "x": -0.6730861504907307,
+        "y": 0.08388585968738643,
+        "zoom": 1
+      },
       "name": {
-        "en": "Montreal Ocarinas",
-        "pt-BR": "Ocarinas da Montreal"
+        "en": "Fengya Ocarina",
+        "pt-BR": "Fengya Ocarina"
       },
-      "url": "https://collshp.com/lmayocarina"
+      "url": "https://s.click.aliexpress.com/e/_mq5yyKP"
+    },
+    {
+      "brand": "Mùhuǒ (木火)",
+      "buttons": [
+        {
+          "label": {
+            "en": "Unboxing",
+            "pt-BR": "Unboxing"
+          },
+          "url": "https://youtube.com/shorts/kPhEdvml-_o"
+        }
+      ],
+      "description": {
+        "en": "This is a handmade Chinese ocarina crafted from maple wood. It features an excellent tone, smooth and sweet in character.",
+        "pt-BR": "Esta é uma ocarina chinesa feita à mão, de madeira bordo, também conhecida como maple. Timbre excelente, suave e doce."
+      },
+      "id": "produto-de3ca6e363",
+      "image": "https://ocarinalibrary.barretolopes.com/_astro/Retrato%20com%20Ocarina%20de%20Madeira.CmF6hA23.png",
+      "imageCrop": {
+        "x": 0.04143947655398037,
+        "y": -0.747364594692839,
+        "zoom": 1
+      },
+      "name": {
+        "en": "Wood Ocarina",
+        "pt-BR": "Ocarina de madeira"
+      },
+      "url": "https://s.click.aliexpress.com/e/_mOPwMbd"
     },
     {
       "brand": "Longxuan",
@@ -94,32 +114,31 @@
       "url": "https://s.click.aliexpress.com/e/_mM6iQ1Z"
     },
     {
-      "brand": "TD",
-      "buttons": [
-        {
-          "label": {
-            "en": "Unboxing",
-            "pt-BR": "Unboxing"
-          },
-          "url": "https://youtube.com/shorts/kPhEdvml-_o"
-        }
-      ],
       "description": {
-        "en": "This is a handmade Chinese ocarina crafted from maple wood. It features an excellent tone, smooth and sweet in character.",
-        "pt-BR": "Esta é uma ocarina chinesa feita à mão, de madeira bordo, também conhecida como maple. Timbre excelente, suave e doce."
+        "en": "It is the best-known and most respected Brazilian ceramic ocarina brand. It offers a wide range of models, including single, double, and triple ocarinas, as well as soprano, alto, bass, and other varieties.",
+        "pt-BR": "É a melhor e mais renomada marca brasileira de ocarinas de cerâmica. Tem ocarinas simples, duplas e triplas, sopranos contralto, baixo etc."
       },
-      "id": "produto-de3ca6e363",
-      "image": "https://ocarinalibrary.barretolopes.com/_astro/Retrato%20com%20Ocarina%20de%20Madeira.CmF6hA23.png",
-      "imageCrop": {
-        "x": 0.04143947655398037,
-        "y": -0.747364594692839,
-        "zoom": 1
-      },
+      "id": "produto-545817670f",
+      "image": "https://ocarinalibrary.barretolopes.com/drive/images/ocarinas/ventokanta/triple-bitumen--b7cd1d4d.jpg",
       "name": {
-        "en": "Wood Ocarina",
-        "pt-BR": "Ocarina de madeira"
+        "en": "VentoKanta Ocarina",
+        "pt-BR": "Ocarina VentoKanta"
       },
-      "url": "https://s.click.aliexpress.com/e/_mOPwMbd"
+      "url": "https://www.instagram.com/vento_kanta/"
+    },
+    {
+      "brand": "Standard",
+      "description": {
+        "en": "Plastic ocarina, basic, durable, with decent sound quality. Excellent for beginners, as it is affordable and offers good tonal quality.",
+        "pt-BR": "Ocarina de plástico, básica, resistente, som decente. Excelente para iniciantes, pois possuem preço acessível e oferecem boa qualidade sonora."
+      },
+      "id": "produto-c5f04cdc77",
+      "image": "https://ocarinalibrary.barretolopes.com/_astro/mini-2dc202e9-cde7-4d48-9e3a-28e24481ac19.zpbtCKFC.webp",
+      "name": {
+        "en": "Montreal Ocarinas",
+        "pt-BR": "Ocarinas da Montreal"
+      },
+      "url": "https://collshp.com/lmayocarina"
     },
     {
       "brand": "Musicar em Casa",
