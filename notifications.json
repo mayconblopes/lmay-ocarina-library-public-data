@@ -3,6 +3,29 @@
     {
       "action": {
         "label": {
+          "en": "Read article",
+          "pt-BR": "Ler artigo"
+        },
+        "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/articles/sarias-song-en/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/sarias-song/"
+        }
+      },
+      "id": "mensagem-artigo-sarias-song",
+      "message": {
+        "en": "Dinamic tablature for Saria’s Song on Alto C ocarina.",
+        "pt-BR": "Tablatura dinâmica de Saria’s Song para ocarina Alto C."
+      },
+      "startsAt": "2026-12-01T00:50:25.276Z",
+      "title": {
+        "en": "Saria’s Song",
+        "pt-BR": "Saria’s Song"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
           "en": "Zelda Songs",
           "pt-BR": "Músicas de Zelda"
         },
@@ -13,8 +36,8 @@
       },
       "id": "mensagem-artigo-coletanea-de-zelda",
       "message": {
-        "en": "A collection of Zelda songs arranged for the ocarina. Bolero of Fire, Epona’s Song, and Gerudo Valley now include interactive tablature and sheet music.",
-        "pt-BR": "Uma coleção de músicas de Zelda com arranjos para Ocarina. Bolero of Fire, Epona Song, Gerudo Valley: inclusão de tablatura iterativa + partitura"
+        "en": "Interactive tablature and sheet music for Saria's Song and Song of Storms.",
+        "pt-BR": "Tablatura e partituras dinâmicas para Saria's Song e Song of Storm."
       },
       "startsAt": "2026-10-31T18:30:12.910Z",
       "title": {
