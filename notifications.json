@@ -3,6 +3,28 @@
     {
       "action": {
         "label": {
+          "en": "Read",
+          "pt-BR": "Leia"
+        },
+        "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/recommendations/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/indica/"
+        }
+      },
+      "id": "mensagem-6dde164fd94c",
+      "message": {
+        "en": "[Click here.](https://ocarinalibrary.barretolopes.com/en/recommendations/)",
+        "pt-BR": "[Clique aqui.](https://ocarinalibrary.barretolopes.com/indica/)"
+      },
+      "title": {
+        "en": "New recommended ocarina: Fengya",
+        "pt-BR": "Nova ocarina recomendada: Fengya"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
           "en": "Zelda Songs",
           "pt-BR": "Músicas de Zelda"
         },
