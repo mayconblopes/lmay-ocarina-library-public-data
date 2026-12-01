@@ -3,6 +3,29 @@
     {
       "action": {
         "label": {
+          "en": "Zelda Songs",
+          "pt-BR": "Músicas de Zelda"
+        },
+        "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/articles/zelda-music-collection/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/coletanea-de-zelda/"
+        }
+      },
+      "id": "mensagem-artigo-coletanea-de-zelda",
+      "message": {
+        "en": "Interactive tablature and sheet music for Kokiri Forest.",
+        "pt-BR": "Tablatura e partituras dinâmicas para Kokiri Forest."
+      },
+      "startsAt": "2026-10-31T18:30:12.910Z",
+      "title": {
+        "en": "Zelda Collection",
+        "pt-BR": "Coletânea de Zelda"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
           "en": "Read article",
           "pt-BR": "Ler artigo"
         },
@@ -20,29 +43,6 @@
       "title": {
         "en": "Saria’s Song",
         "pt-BR": "Saria’s Song"
-      },
-      "type": "info"
-    },
-    {
-      "action": {
-        "label": {
-          "en": "Zelda Songs",
-          "pt-BR": "Músicas de Zelda"
-        },
-        "url": {
-          "en": "https://ocarinalibrary.barretolopes.com/en/articles/zelda-music-collection/",
-          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/coletanea-de-zelda/"
-        }
-      },
-      "id": "mensagem-artigo-coletanea-de-zelda",
-      "message": {
-        "en": "Interactive tablature and sheet music for Saria's Song and Song of Storms.",
-        "pt-BR": "Tablatura e partituras dinâmicas para Saria's Song e Song of Storm."
-      },
-      "startsAt": "2026-10-31T18:30:12.910Z",
-      "title": {
-        "en": "Zelda Collection",
-        "pt-BR": "Coletânea de Zelda"
       },
       "type": "info"
     },
