@@ -3,6 +3,25 @@
     {
       "action": {
         "label": {
+          "pt-BR": "Ler artigo"
+        },
+        "url": {
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/como-cuidar-da-sua-ocarina/"
+        }
+      },
+      "id": "mensagem-artigo-como-cuidar-da-sua-ocarina",
+      "message": {
+        "pt-BR": "Aprenda a limpar, higienizar, secar e guardar sua ocarina"
+      },
+      "startsAt": "2026-12-02T12:43:52.474Z",
+      "title": {
+        "pt-BR": "Como cuidar da sua ocarina"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
           "en": "Read",
           "pt-BR": "Leia"
         },
