@@ -3,21 +3,26 @@
     {
       "action": {
         "label": {
+          "en": "Read article",
           "pt-BR": "Ler artigo"
         },
         "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/articles/how-to-care-for-your-ocarina/",
           "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/como-cuidar-da-sua-ocarina/"
         }
       },
       "id": "mensagem-artigo-como-cuidar-da-sua-ocarina",
       "message": {
+        "en": "Learn how to clean, sanitize, dry, and store your ocarina.",
         "pt-BR": "Aprenda a limpar, higienizar, secar e guardar sua ocarina"
       },
       "startsAt": "2026-12-02T12:43:52.474Z",
       "title": {
+        "en": "How to Care for Your Ocarina",
         "pt-BR": "Como cuidar da sua ocarina"
       },
-      "type": "info"
+      "type": "info",
+      "updatedAt": "2026-12-02T12:52:29.385Z"
     },
     {
       "action": {
