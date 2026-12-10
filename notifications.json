@@ -3,6 +3,30 @@
     {
       "action": {
         "label": {
+          "en": "Zelda Songs",
+          "pt-BR": "Músicas de Zelda"
+        },
+        "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/articles/zelda-music-collection/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/coletanea-de-zelda/"
+        }
+      },
+      "id": "mensagem-artigo-coletanea-de-zelda",
+      "message": {
+        "en": "Tablatura e partituras dinâmicas para Zelda's Lullaby.",
+        "pt-BR": "Tablatura e partituras dinâmicas para Zelda's Lullaby."
+      },
+      "startsAt": "2026-10-31T18:30:12.910Z",
+      "title": {
+        "en": "Zelda Collection",
+        "pt-BR": "Coletânea de Zelda"
+      },
+      "type": "info",
+      "updatedAt": "2026-12-10T16:05:35.184Z"
+    },
+    {
+      "action": {
+        "label": {
           "en": "View the National Registry",
           "pt-BR": "Ver Cadastro Nacional"
         },
@@ -66,29 +90,6 @@
       "title": {
         "en": "New recommended ocarina: Fengya",
         "pt-BR": "Nova ocarina recomendada: Fengya"
-      },
-      "type": "info"
-    },
-    {
-      "action": {
-        "label": {
-          "en": "Zelda Songs",
-          "pt-BR": "Músicas de Zelda"
-        },
-        "url": {
-          "en": "https://ocarinalibrary.barretolopes.com/en/articles/zelda-music-collection/",
-          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/coletanea-de-zelda/"
-        }
-      },
-      "id": "mensagem-artigo-coletanea-de-zelda",
-      "message": {
-        "en": "Interactive tablature and sheet music for Kokiri Forest.",
-        "pt-BR": "Tablatura e partituras dinâmicas para Kokiri Forest."
-      },
-      "startsAt": "2026-10-31T18:30:12.910Z",
-      "title": {
-        "en": "Zelda Collection",
-        "pt-BR": "Coletânea de Zelda"
       },
       "type": "info"
     },
