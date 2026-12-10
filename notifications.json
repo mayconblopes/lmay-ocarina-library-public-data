@@ -3,6 +3,29 @@
     {
       "action": {
         "label": {
+          "en": "View the National Registry",
+          "pt-BR": "Ver Cadastro Nacional"
+        },
+        "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/national-ocarina-registry/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/cadastro-nacional-de-ocarinistas/"
+        }
+      },
+      "id": "mensagem-cadastro-nacional-12-mxbtt86g-3e25d196",
+      "message": {
+        "en": "**Raquel Navogino** has joined the National Ocarinist Registry as entry nº 12.",
+        "pt-BR": "**Raquel Navogino** foi incluído(a) no Cadastro Nacional de Ocarinistas, no registro nº 12."
+      },
+      "startsAt": "2026-12-06T12:37:07.624Z",
+      "title": {
+        "en": "New National Registry entry: Raquel Navogino",
+        "pt-BR": "Novo Cadastro Nacional: Raquel Navogino"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
           "en": "Read article",
           "pt-BR": "Ler artigo"
         },
