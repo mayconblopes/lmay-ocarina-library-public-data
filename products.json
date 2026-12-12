@@ -73,12 +73,7 @@
         "pt-BR": "Ocarinas de cerâmica, muito bem construídas. Excelente afinação. Não necessita de Acute Bend. Belíssimo acabamento."
       },
       "id": "produto-aa3f635713",
-      "image": "https://ocarinalibrary.barretolopes.com/_astro/20261130_133724.DXFLMT0p.jpg",
-      "imageCrop": {
-        "x": -0.6730861504907307,
-        "y": 0.08388585968738643,
-        "zoom": 1
-      },
+      "image": "https://ocarinalibrary.barretolopes.com/_astro/20261130_133724.BPaVt6cq.jpg",
       "name": {
         "en": "Fengya Ocarina",
         "pt-BR": "Fengya Ocarina"
@@ -156,6 +151,15 @@
     },
     {
       "brand": "Eclipse Alto C",
+      "buttons": [
+        {
+          "label": {
+            "en": "TikTok Shop",
+            "pt-BR": "TikTok Shop"
+          },
+          "url": "https://vt.tiktok.com/ZS95ERehcJPW8-3we49/"
+        }
+      ],
       "description": {
         "en": "Student-level ocarina. Honest, reliable tone. Well tuned and intonated.",
         "pt-BR": "Ocarina nível estudante. Som honesto. Bem afinada."
@@ -175,7 +179,7 @@
         "pt-BR": "Ocarina de plástico, básica, resistente, som decente. Excelente para iniciantes, pois possuem preço acessível e oferecem boa qualidade sonora."
       },
       "id": "produto-c5f04cdc77",
-      "image": "https://ocarinalibrary.barretolopes.com/_astro/mini-2dc202e9-cde7-4d48-9e3a-28e24481ac19.zpbtCKFC.webp",
+      "image": "https://ocarinalibrary.barretolopes.com/_astro/Ocarinas%20Pretas%20e%20Prateadas%20em%20Destaque.CIqT1RGO.png",
       "name": {
         "en": "Montreal Ocarinas",
         "pt-BR": "Ocarinas da Montreal"
@@ -217,10 +221,10 @@
         "pt-BR": "Leia este artigo para saber mais sobre essas e outras opções de ocarinas!"
       },
       "id": "produto-60ea52a876",
-      "image": "https://ocarinalibrary.barretolopes.com/_astro/descobri-e-agora-cover-pt-BR.Bnz5v2Jb.png",
+      "image": "https://ocarinalibrary.barretolopes.com/_astro/descobri-e-agora-cover-pt-BR.BrfYVxGC.png",
       "imageCrop": {
-        "x": 0.9858233369683752,
-        "y": -0.12,
+        "x": 1,
+        "y": -0.023264267539076695,
         "zoom": 1
       },
       "name": {
