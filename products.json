@@ -1,6 +1,25 @@
 {
   "products": [
     {
+      "brand": "L.May",
+      "description": {
+        "en": "Android app featuring a tuner, rhythm training, music reading, and ear training for the Alto C Ocarina. One-time purchase with lifetime access. Ad-free.",
+        "pt-BR": "App para Android - Afinador, ritmo, leitura musical e treino auditivo para Ocarina Alto C. Preço único e compra vitalícia. Livre de anúncios."
+      },
+      "id": "produto-4b63ceb520",
+      "image": "https://lh3.googleusercontent.com/aU2BQeiiBaA8vJzAKBHXJS-p9_NnP_5-jjuCoi1JKW1eqyKgJuNDRNBnKspsyg1rzuBbWhuoPNNgNt7Ean2oszY",
+      "imageCrop": {
+        "x": -0.8091603053435115,
+        "y": -0.05234460196292257,
+        "zoom": 1
+      },
+      "name": {
+        "en": "L.May Ocarina Practice",
+        "pt-BR": "L.May Ocarina Practice"
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.lmay.ocarinapractice"
+    },
+    {
       "brand": "Nomad",
       "buttons": [
         {
@@ -134,6 +153,20 @@
         "pt-BR": "Ocarina VentoKanta"
       },
       "url": "https://www.instagram.com/vento_kanta/"
+    },
+    {
+      "brand": "Eclipse Alto C",
+      "description": {
+        "en": "Student-level ocarina. Honest, reliable tone. Well tuned and intonated.",
+        "pt-BR": "Ocarina nível estudante. Som honesto. Bem afinada."
+      },
+      "id": "produto-8e6370ea6e",
+      "image": "https://down-br.img.susercontent.com/file/br-11134207-820mf-mv37dh47avb798.webp",
+      "name": {
+        "en": "Eclipse Alto C",
+        "pt-BR": "Eclipse Alto C"
+      },
+      "url": "https://s.shopee.com.br/4Vf4pB8uxI"
     },
     {
       "brand": "Standard",
