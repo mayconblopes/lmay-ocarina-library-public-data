@@ -3,6 +3,29 @@
     {
       "action": {
         "label": {
+          "en": "View the National Registry",
+          "pt-BR": "Ver Cadastro Nacional"
+        },
+        "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/national-ocarina-registry/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/cadastro-nacional-de-ocarinistas/"
+        }
+      },
+      "id": "mensagem-cadastro-nacional-13-mxxdkgfo-918859ce",
+      "message": {
+        "en": "**Jean Pablo Costa** has joined the National Ocarinist Registry as entry nº 13.",
+        "pt-BR": "**Jean Pablo Costa** foi incluído(a) no Cadastro Nacional de Ocarinistas, no registro nº 13."
+      },
+      "startsAt": "2026-12-21T14:33:20.436Z",
+      "title": {
+        "en": "New National Registry entry: Jean Pablo Costa",
+        "pt-BR": "Novo Cadastro Nacional: Jean Pablo Costa"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
           "en": "Read article",
           "pt-BR": "Ler artigo"
         },
