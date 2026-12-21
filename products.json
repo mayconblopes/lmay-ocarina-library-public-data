@@ -62,10 +62,17 @@
       "buttons": [
         {
           "label": {
-            "en": "Unboxing",
-            "pt-BR": "Unboxing"
+            "en": "Unboxing 1",
+            "pt-BR": "Unboxing 1"
           },
           "url": "https://youtu.be/FMJflbEssKk"
+        },
+        {
+          "label": {
+            "en": "Unboxing 2",
+            "pt-BR": "Unboxing 2"
+          },
+          "url": "https://www.youtube.com/watch?v=VaTcQUvbbOk"
         }
       ],
       "description": {
