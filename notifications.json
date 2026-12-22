@@ -3,6 +3,29 @@
     {
       "action": {
         "label": {
+          "en": "Read article",
+          "pt-BR": "Ler artigo"
+        },
+        "url": {
+          "en": "https://ocarinalibrary.barretolopes.com/en/articles/chrono-trigger-for-ocarina/",
+          "pt-BR": "https://ocarinalibrary.barretolopes.com/artigos/coletanea-de-chrono-trigger/"
+        }
+      },
+      "id": "mensagem-artigo-coletanea-de-chrono-trigger",
+      "message": {
+        "en": "Play Guardia Millennial Fair from the Chrono Trigger soundtrack in an arrangement for alto C ocarina.",
+        "pt-BR": "Toque Guardia Millennial Fair, da trilha de Chrono Trigger, em um arranjo para ocarina Alto C."
+      },
+      "startsAt": "2026-12-22T09:51:34.777Z",
+      "title": {
+        "en": "Chrono Trigger for ocarina",
+        "pt-BR": "Chrono Trigger para ocarina"
+      },
+      "type": "info"
+    },
+    {
+      "action": {
+        "label": {
           "en": "View the National Registry",
           "pt-BR": "Ver Cadastro Nacional"
         },
